@@ -91,6 +91,8 @@ Projects below link to repositories I have shared. The summaries focus on the co
 <p align="center">
   <a href="https://github.com/Barath421?tab=repositories"><strong>Explore all my repositories →</strong></a>
 </p>
+</table>
+
 
 ---
 
