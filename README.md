@@ -55,12 +55,42 @@ I'm a Computer Science and Engineering student passionate about **Cloud Computin
 
 ---
 
-### 📂 Projects & Hands-on Practice
+## 🚀 Projects I've Built
 
-- **AWS Cloud Labs:** Hands-on practice with EC2, S3, VPC, and AWS networking.
-- **Healthcare Chatbot:** AI-powered chatbot developed using Python and Google Gemini API.
-- **College Suggestion System:** Data-driven college recommendation system for TNEA counselling.
-- **Wildlife Sanctuary Management System:** Web-based management application using PHP and MySQL.
+Projects below link to repositories I have shared. The summaries focus on the components and workflows used—without claiming production-scale deployments or invented outcomes.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+  <h3>☁️ Three-Tier AWS Application</h3>
+  <p>Terraform-based AWS infrastructure featuring a load balancing tier, web/application tier, and managed database tier.</p>
+  <ul>
+    <li>Application Load Balancer for distributing incoming traffic</li>
+    <li>EC2 instances running Apache2 and serving an HTML page</li>
+    <li>Amazon RDS for managed database services</li>
+    <li>VPC, subnets, and security groups</li>
+    <li>S3 remote backend for Terraform state</li>
+    <li>Jenkins pipeline for Terraform operations</li>
+  </ul>
+  <a href="https://github.com/Barath421/Three-Tier-Application"><strong>View repository →</strong></a>
+</td>
+    <td width="50%" valign="top">
+      <h3>🐳 Website Automation</h3>
+      <p>Website deployment and infrastructure automation using Docker, Terraform, Jenkins, and AWS.</p>
+      <ul>
+        <li>HTML website served by Nginx in a Docker container</li>
+        <li>Docker image build and push to Docker Hub</li>
+        <li>AWS EC2 infrastructure</li>
+        <li>S3 backend for Terraform state</li>
+        <li>CloudWatch monitoring configuration</li>
+      </ul>
+      <a href="https://github.com/Barath421/Website-Automation"><strong>View repository →</strong></a>
+    </td>
+  </tr>
+  <tr>
+<p align="center">
+  <a href="https://github.com/Barath421?tab=repositories"><strong>Explore all my repositories →</strong></a>
+</p>
 
 ---
 
